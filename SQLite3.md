@@ -43,7 +43,7 @@ Ajouter en dessous de la déclaration de la connexion à la BdD `var_co.results_
 On peut alors récupérer les valeurs de la façon suivante :<br/>
 ```
 var_return.each do |row|
-    puts x['col_name']
+    puts row['col_name']
 end
 ```
 ###Transaction
